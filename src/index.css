@@ -1,0 +1,78 @@
+
+
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Audiowide&family=Bacasime+Antique&family=Baloo+2:wght@400..800&family=Goldman:wght@400;700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Playwrite+IN+Guides&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Prosto+One&family=Zen+Dots&display=swap');
+@import url('https://fonts.cdnfonts.com/css/conthrax');
+
+@import "tailwindcss";
+
+.slide-underline {
+  position: relative;
+  padding-bottom: 0.2rem;
+}
+
+.slide-underline::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 2px;
+
+  opacity: 0;
+  transition: width 0.25s ease, opacity 0.25s ease;
+}
+
+.slide-underline:hover::after,
+.slide-underline.active::after,
+.slide-underline[aria-current='page']::after {
+  width: 100%;
+  opacity: 1;
+  background-color: green;
+}
+
+
+.poppins-thin {
+  font-family: "Poppins", sans-serif;
+  font-weight: 100;
+  font-style: normal;
+}
+
+.poppins-extralight {
+  font-family: "Poppins", sans-serif;
+  font-weight: 200;
+  font-style: normal;
+}
+
+.zen-dots-regular {
+  font-family: "Zen Dots", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+}
+.audiowide-regular {
+  font-family: "Audiowide", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+}
+.conthrax-regular {
+  font-family: 'Conthrax', sans-serif;
+  
+}
+
+@theme {
+  --shadow-3xl: 0 2px  rgba(0, 0, 0, 0.60); 
+}
+
+
+.inter-uniquifier {
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
+}
+
+.raleway {
+  font-family: "Raleway", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+}
